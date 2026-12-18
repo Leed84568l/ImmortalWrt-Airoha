@@ -45,7 +45,7 @@ on:
       extra_packages:
         description: '附加软件包（空格分隔；包名前加 - 表示移除。可用选包页生成）'
         required: false
-        default: 'kmod-wireguard luci-proto-wireguard prometheus-node-exporter-ucode-wireguard wg-installer-server-hotplug-babeld wg-installer-server-hotplug-olsrd wgsd-coredns'
+        default: 'docker docker-compose dockerd kmod-input-matrixkmap kmod-wireguard libopensc luci-app-ddns-go luci-app-docker luci-app-dockerman luci-app-homeproxy luci-app-openclash luci-proto-wireguard luci-ssl-openssl natmap prometheus-node-exporter-ucode-wireguard rpcd-mod-wireguard tailscale wg-installer-server wg-installer-server-hotplug-babeld wg-installer-server-hotplug-olsrd wgsd-coredns wireguard-tools'
         type: string
       pkg_versions:
         description: '⚗️ 实验性 · 指定软件包版本（如 sing-box=1.13.19，跨版本不保证编得过；留空用 config/pkg-versions.txt）'
