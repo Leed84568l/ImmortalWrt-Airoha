@@ -43,7 +43,7 @@ on:
           - 1G
           - 2G
       extra_packages:
-        description: '附加软件包（空格分隔；包名前加 - 表示移除。可用选包页生成）'
+        description: +kmod-wireguard luci-proto-wireguard prometheus-node-exporter-ucode-wireguard wg-installer-server-hotplug-babeld wg-installer-server-hotplug-olsrd wgsd-coredns'附加软件包（空格分隔；包名前加 - 表示移除。可用选包页生成）'
         required: false
         default: ''
         type: string
